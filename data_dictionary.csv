@@ -1,0 +1,12 @@
+Column,Description,Data Type
+date,Date of cloud resource usage,Date
+team,Team responsible for resource usage,Categorical
+service,Cloud service name,Categorical
+region,Cloud deployment region,Categorical
+resource_id,Unique resource identifier,Text
+environment,Deployment environment,Categorical
+instance_type,Cloud instance type,Categorical
+usage_amount,Quantity of resource usage,Numeric
+unit_cost,Cost per usage unit,Numeric
+cost,Total recorded resource cost,Numeric
+month,Monthly billing period,Text

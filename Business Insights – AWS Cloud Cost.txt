@@ -1,0 +1,55 @@
+# Business Insights – AWS Cloud Cost Analytics
+
+## 1. Overall Cloud Spending
+- Total records analysed: 66,427.
+- Total cloud expenditure: 926,159.01.
+- The dataset contains 8 services, 5 teams, 4 regions and 3 environments.
+- Analysis period: January 2023 to June 2024.
+
+## 2. Service-wise Insights
+- EBS has the highest expenditure of 393,810.13 (42.52%).
+- EC2 is the second-highest spending service at 184,565.00 (19.93%).
+- SageMaker contributes 110,512.81 (11.93%).
+- Lambda has the lowest expenditure at 2,704.18 (0.29%).
+
+**Recommendation:** Review EBS storage allocation, EC2 resource utilisation and SageMaker training workloads to identify possible cost-saving opportunities.
+
+## 3. Team-wise Insights
+- Platform-DevOps has the highest expenditure at 317,838.36.
+- Engineering follows with 257,654.41.
+- ML-Research contributes 201,001.02.
+- Marketing-Web has the lowest expenditure at 54,341.21.
+
+**Recommendation:** Monitor team-wise spending and establish budgets to improve cost accountability.
+
+## 4. Environment-wise Insights
+- Production expenditure: 630,781.20.
+- Development expenditure: 147,834.53.
+- Staging expenditure: 147,543.29.
+
+**Recommendation:** Review development and staging resource usage and consider scheduling unused resources.
+
+## 5. Region-wise Insights
+- us-east-1 has the highest expenditure at 571,091.82.
+- us-west-2 follows at 274,257.36.
+- ap-south-1 has the lowest expenditure at 30,981.43.
+
+**Recommendation:** Monitor regional resource allocation and compare spending patterns across regions.
+
+## 6. Monthly Spending Insights
+- May 2024 recorded the highest monthly expenditure of 61,473.06.
+- February 2023 recorded the lowest monthly expenditure of 36,883.41.
+- Monthly expenditure generally increased over the analysis period.
+
+**Recommendation:** Track monthly spending trends and investigate unusual cost increases.
+
+## 7. High-Cost Resource Insights
+- sagemaker-training-001 is the highest-cost resource at 53,311.40.
+- High-cost resources should be reviewed regularly to identify optimisation opportunities.
+
+## 8. Conclusion
+The analysis identifies EBS as the largest spending service, Platform-DevOps as the highest-spending team, and us-east-1 as the highest-spending region.
+
+The findings can help organisations monitor cloud expenditure, improve resource allocation and identify potential cost optimisation opportunities.
+
+**Note:** The dataset contains synthetic AWS-style billing data. The recommendations are opportunities for further investigation, not confirmed savings.
